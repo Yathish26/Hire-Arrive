@@ -43,6 +43,6 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ## Contact
 
-If you have any questions or feedback, please reach out to [yathishkumar2013@gmail.com](mailto:yathishkumar2013@gmail.com) or Telegram [@iamyathz](https://t.me/iamyathz).
+If you have any questions or feedback, please reach out to [yathishkumar2013@gmail.com](mailto:iamyathz@gmail.com) or Telegram [@iamyathz](https://t.me/iamyathz).
 
 ## Thank you for your interest in Hire Arrive! 🎉
